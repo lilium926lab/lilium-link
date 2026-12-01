@@ -1,9 +1,9 @@
 {
   "plan": "Power",
-  "weekly_used_percent": 4,
-  "weekly_left_percent": 96,
+  "weekly_used_percent": 6,
+  "weekly_left_percent": 94,
   "weekly_resets_at": "2026-12-02T11:21:00+09:00",
   "additional_tokens_used_percent": 0,
   "additional_tokens_left": "12B",
-  "updated_at": "2026-12-01T11:21:43+09:00"
+  "updated_at": "2026-12-01T17:21:36+09:00"
 }
